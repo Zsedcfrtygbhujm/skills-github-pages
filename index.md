@@ -1,4 +1,4 @@
 ---
 title: Welcome to my blog!
 ---
-Type anything you want!
+hello!Type anything you want!
